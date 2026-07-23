@@ -82,7 +82,7 @@ Published Databricks SQL Dashboard â€” **Olist E-Commerce Business Overview** â€
 3. Late Delivery Rate by Seller (bar chart)
 4. Top Products by Revenue (bar chart)
 
-*(Add a screenshot or link to your published dashboard here.)*
+https://dbc-be31f098-78aa.cloud.databricks.com/dashboardsv3/01f182ccb620136193b5974ed1dbe6e8/published?o=7474653590185403
 
 ---
 
